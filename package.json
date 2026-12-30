@@ -1,0 +1,14 @@
+{
+  "name": "naidul-ticket-bot",
+  "version": "1.0.0",
+  "description": "NAIDUL TICKET BOT - Ultimate Edition",
+  "main": "src/index.js",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "deploy": "node --env-file=.env src/deploy-commands.js",
+    "restore": "node scripts/restore.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": { "discord.js": "^14.16.0" }
+}
