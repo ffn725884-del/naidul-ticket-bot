@@ -5,8 +5,8 @@
   "main": "src/index.js",
   "engines": { "node": ">=22.13.0" },
   "scripts": {
-    "start": "node --env-file=.env src/index.js",
-    "deploy": "node --env-file=.env src/deploy-commands.js",
+    "start": "node src/index.js",
+"deploy": "node src/deploy-commands.js",
     "restore": "node scripts/restore.js",
     "check": "node scripts/check.js"
   },
